@@ -1,0 +1,27 @@
+.about {
+  padding: 80px 20px;
+  background-color: #fff0f5;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.2);
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  color: #d63384;
+  margin-bottom: 20px;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}

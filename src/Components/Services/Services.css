@@ -1,0 +1,43 @@
+.services {
+  padding: 80px 20px;
+  background-color: #fff5f8;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.services h2 {
+  font-size: 2.5rem;
+  color: #d63384;
+  margin-bottom: 40px;
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.service-card {
+  background: #ffffff;
+  padding: 30px;
+  width: 250px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(255, 105, 180, 0.15);
+  transition: 0.3s ease;
+}
+
+.service-card h3 {
+  color: #ff1493;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(255, 20, 147, 0.25);
+}
